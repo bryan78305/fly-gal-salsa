@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Fly Gal Salsa</title>
+<meta name="claude:search" content="A small-batch homemade salsa shop page. Visitors browse three salsas by heat level, pick jars, see a running total and copy or text the order for local pickup. Near-black, tan, red and teal with hand-cut lettering, speckled chile drawings and large food photographs. Also known as a product landing page or food storefront.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Fly Gal Salsa: homemade small-batch salsa by Megan in Missoula, Montana. Mild, medium and hot, in 16 oz jars.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600&family=Ribeye&display=swap">
+<style>
+:root{color-scheme:dark;--ink:#161b14;--tan:#b78f5a;--red:#e03a45;--hot:#f0565e;--teal:#2a626a;--sky:#5fa3ac;--cream:#f5e9d3}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--ink);color:var(--cream);font:17px/1.6 Archivo,Helvetica,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Ribeye,Rockwell,Georgia,serif;font-weight:400;text-transform:uppercase;line-height:1.06;margin:0;-webkit-text-stroke:.018em currentColor}
+h2{font-size:clamp(34px,5vw,60px)}h3{font-size:clamp(26px,2.6vw,34px)}p{margin:0;max-width:60ch}
+img{display:block;max-width:100%;height:auto}
+.in{width:min(1200px,100% - 40px);margin-inline:auto}.band{padding-block:clamp(56px,8vw,112px)}
+.tan{background:var(--tan);color:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,7vw,100px);align-items:center}
+.txt{display:grid;gap:22px;justify-items:start}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:60px;padding:12px 38px;border:0;border-radius:40px;background:var(--teal);color:#fff;font:15px/1.2 "Archivo Black",Arial,sans-serif;text-transform:uppercase;text-decoration:none;cursor:pointer;text-align:center}
+.btn:hover{background:#1f4d54}.btn.r{background:#c42632}.btn.r:hover{background:#a51d28}
+:focus-visible{outline:3px solid var(--cream);outline-offset:3px}.tan :focus-visible{outline-color:var(--ink)}
+.frame{border:13px solid var(--ink);outline:12px solid var(--red);border-radius:52px;overflow:hidden;margin:12px;background:var(--ink)}
+.frame img{width:100%;height:100%;object-fit:cover;border-radius:38px}
+.ring{position:relative;display:inline-block;margin-left:.12em}.ring svg{position:absolute;left:-9%;top:-16%;width:118%;height:138%;pointer-events:none;overflow:visible}
+.ring span{position:relative}
+.wave{display:block;width:100%;height:auto;color:var(--teal)}
+.note{font-size:14px}
+@media(max-width:760px){.two{grid-template-columns:1fr}.btn{width:100%}.frame{border-radius:40px;border-width:9px;outline-width:8px}.frame img{border-radius:30px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="chile" viewBox="-6 -4 336 150"><g id="c0" stroke-linejoin="round" stroke-linecap="round">
+<path d="M62 48C100 16 188 26 240 66c24 18 48 26 70 20-14 34-66 42-118 32C130 106 76 116 54 86 46 72 50 58 62 48Z" fill="#b78f5a" stroke="#e03a45" stroke-width="17"/>
+<path d="M62 56C44 52 36 34 12 32" fill="none" stroke="#e03a45" stroke-width="23"/>
+<path d="M62 48C100 16 188 26 240 66c24 18 48 26 70 20-14 34-66 42-118 32C130 106 76 116 54 86 46 72 50 58 62 48Z" fill="#b78f5a" stroke="#161b14" stroke-width="9"/>
+<path d="M62 56C44 52 36 34 12 32" fill="none" stroke="#161b14" stroke-width="14"/>
+<path d="M64 44c22 2 30 10 26 18 14 2 16 12 4 16 4 10-6 16-16 12-10 4-24-6-26-16-2-14 2-26 12-30Z" fill="#161b14"/>
+<path d="M110 92c50 8 112 18 168 10-34 16-116 12-168-10Z" fill="#161b14"/>
+<g fill="#161b14"><circle cx="116" cy="48" r="5"/><circle cx="136" cy="62" r="4"/><circle cx="150" cy="44" r="5"/><circle cx="172" cy="60" r="5"/><circle cx="188" cy="48" r="4"/><circle cx="206" cy="66" r="5"/><circle cx="156" cy="78" r="4"/><circle cx="188" cy="82" r="5"/><circle cx="226" cy="82" r="4"/><circle cx="246" cy="88" r="4"/><circle cx="118" cy="74" r="4"/></g>
+<g fill="#e03a45"><circle cx="130" cy="46" r="4"/><circle cx="154" cy="60" r="4"/><circle cx="172" cy="76" r="4"/><circle cx="208" cy="84" r="4"/><circle cx="188" cy="64" r="3.5"/></g></g></symbol>
+<symbol id="jar" viewBox="0 0 80 80"><path d="M41 2c22-1 38 15 37 38S62 79 39 78 1 60 2 38 19 3 41 2Z" fill="#b78f5a"/><rect x="25" y="13" width="30" height="9" rx="2" fill="#161b14"/><path d="M27 25h26c1 5 7 7 7 13v20c0 6-3 9-8 9H28c-5 0-8-3-8-9V38c0-6 6-8 7-13Z" fill="#161b14"/><path d="M25 40c5-4 9 3 15 0s10-3 15 0v17c0 4-2 5-5 5H30c-3 0-5-1-5-5Z" fill="#e03a45"/><g fill="#b78f5a"><circle cx="33" cy="48" r="2"/><circle cx="44" cy="46" r="2"/><circle cx="39" cy="56" r="2"/><circle cx="49" cy="55" r="2"/></g></symbol>
+<symbol id="oval" viewBox="0 0 300 100" preserveAspectRatio="none"><path d="M150 93C60 96 6 76 8 48S80 6 160 7s134 18 132 44-56 42-128 42" fill="none" stroke="#2a626a" stroke-width="7" vector-effect="non-scaling-stroke"/></symbol>
+</defs></svg>
+
+<style>
+header{padding-block:22px}nav{display:flex;justify-content:space-between;align-items:center;gap:16px}
+nav>a svg{width:66px;height:66px;display:block}nav div{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 26px}
+nav div a{color:var(--hot);font:14px/44px "Archivo Black",Arial,sans-serif;text-transform:uppercase;text-decoration:none}nav div a:hover{color:var(--cream)}
+.hero img{width:100%;aspect-ratio:2.35;object-fit:cover;object-position:50% 45%}
+.hero h1{color:var(--red);font-size:min(10.2vw,132px);text-align:center;white-space:nowrap;margin-top:-.52em;position:relative;text-shadow:0 0 34px rgba(22,27,20,.75)}
+.hero .wave{width:88%;margin:-4px auto 0}
+.hero .go{display:flex;align-items:center;justify-content:space-between;gap:24px 48px;padding-block:34px 60px}.hero .go p{font-size:clamp(18px,1.7vw,21px)}.hero .btn{flex:none}
+@media(max-width:760px){nav div{gap:0 18px}nav>a svg{width:54px;height:54px}.hero img{aspect-ratio:.98;object-position:58% 50%}.hero h1{font-size:17.2vw;white-space:normal;line-height:.98}.hero .wave{width:100%}.hero .go{flex-direction:column;align-items:stretch;padding-bottom:48px}nav .x{display:none}}
+</style>
+<header class="in"><nav aria-label="Main"><a href="#top" aria-label="Fly Gal Salsa home"><svg aria-hidden="true"><use href="#jar"/></svg></a><div><a href="#salsas">Salsas</a><a href="#megan">Meet Megan</a><a href="#order">Order</a><a class="x" href="https://www.missoulaflyguy.com/">Missoula Fly Guy</a></div></nav></header>
+<main id="top">
+<section class="hero in"><img src="img/scoop.jpg" width="2048" height="1152" alt="A tortilla chip lifting a heap of chunky tomato salsa from a bowl">
+<h1>Fly Gal <span style="display:inline-block">Salsa</span></h1>
+<svg class="wave" viewBox="0 0 1060 60" aria-hidden="true"><path d="M6 30q26-28 52 0t52 0 52 0 52 0 52 0 52 0 52 0 52 0 52 0 52 0 52 0 52 0 52 0 52 0 52 0 52 0 52 0 52 0 52 0 52 0" fill="none" stroke="currentColor" stroke-width="15"/></svg>
+<div class="go"><p>Homemade in Missoula, Montana. Chopped by hand, cooked in small batches and packed in 16 oz jars.</p><a class="btn r" href="#order">Order your jars</a></div></section>
+
+<section class="tan band"><div class="in two"><div class="txt"><h2>We make <span class="ring"><svg aria-hidden="true"><use href="#oval"/></svg><span>salsa!</span></span></h2>
+<p>Real tomatoes, real peppers and plenty of lime and cilantro. Megan makes every batch in her own kitchen, and keeps it chunky enough to need a sturdy chip.</p><p>Pick your heat, tell her how many jars, and come get them.</p><a class="btn" href="#salsas">See the salsas</a></div>
+<div class="frame" style="aspect-ratio:1.15"><img src="img/bowl.jpg" alt="Stone molcajete piled with fresh tomato salsa, limes, jalapeños and chips" style="object-position:82% 50%"></div></div>
+<style>.big{text-align:center;padding-top:clamp(48px,7vw,90px)}.big svg.p{width:min(340px,70%);display:block;margin:0 auto 34px;transform:rotate(-9deg)}.big h2{max-width:17em;text-wrap:balance;margin:auto;font-size:clamp(30px,5vw,64px);line-height:1.2}.sq{text-decoration:underline wavy var(--teal) 4px;text-underline-offset:.16em;text-decoration-skip-ink:none}</style>
+<div class="in big"><svg class="p" viewBox="0 0 336 150" aria-hidden="true"><use href="#chile"/></svg><h2>Open a jar, <span class="sq">pass the chips</span> and try to save some <span class="sq">for&nbsp;dinner</span></h2></div></section>
+
+<style>
+.jars{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,4vw,56px);margin-top:54px}
+.jars article{display:flex;flex-direction:column;gap:14px}.jars .frame{aspect-ratio:.86;margin-bottom:22px}
+.jars article:nth-child(2) .frame,.jars article:nth-child(2) .frame img{border-radius:50%}
+.jars h3{color:var(--tan)}.heat{display:flex;align-items:center;gap:8px;font-weight:600}.heat i{width:30px;height:10px;border-radius:9px;background:#3a4236}.heat i.on{background:var(--red)}
+.jars .pr{font:26px/1 "Archivo Black",Arial,sans-serif;margin-top:auto;padding-top:6px}.jars .pr small{font:15px Archivo,Arial,sans-serif}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px 60px;flex-wrap:wrap}.head h2{color:var(--tan)}.head p{max-width:40ch}
+@media(max-width:760px){.jars{grid-template-columns:1fr;gap:64px}}
+</style>
+<section class="band" id="salsas"><div class="in"><div class="head"><h2>Pick your heat</h2><p>Three salsas, named after what’s hatching on the river. <span class="note">Names, ingredients and prices are samples for Megan to confirm.</span></p></div><div class="jars" id="jars"></div></div></section>
+
+<style>.mq{overflow:hidden;padding-block:0 clamp(40px,6vw,80px)}.mq svg{display:block;width:2800px;height:150px;animation:m 40s linear infinite}.mq text{font:62px Ribeye,Georgia,serif;fill:var(--sky)}@keyframes m{to{transform:translateX(-1400px)}}</style>
+<div class="mq" role="img" aria-label="He catches fish. She makes salsa."><svg viewBox="0 0 2800 150" aria-hidden="true"><path id="w" d="M0 92q87.5-50 175 0t175 0 175 0 175 0 175 0 175 0 175 0 175 0 175 0 175 0 175 0 175 0 175 0 175 0 175 0 175 0" fill="none"/><text><textPath href="#w" textLength="1440">HE CATCHES FISH · SHE MAKES SALSA · </textPath></text><text><textPath href="#w" startOffset="50%" textLength="1440">HE CATCHES FISH · SHE MAKES SALSA · </textPath></text></svg></div>
+
+<style>.ph{position:relative}.ph .fg{position:absolute;width:36%;right:-3%;bottom:-11%;border-radius:50%}.ph{margin-bottom:30px}</style>
+<section class="tan band" id="megan"><div class="in two"><div class="ph"><div class="frame" style="aspect-ratio:1.1"><img src="img/hands.jpg" alt="Chopping tomatoes on a wooden board beside onion, cilantro and jalapeño" style="object-position:42% 50%"></div><a class="fg" href="https://www.missoulaflyguy.com/" aria-label="Missoula Fly Guy website"><img src="img/flyguy.png" width="650" height="650" alt="Missoula Fly Guy logo"></a></div>
+<div class="txt"><h2>Meet Megan</h2><p>Megan is the Fly Gal, and the cook behind every jar. If the name sounds familiar, that’s because she’s married to Jake, the guide who runs Missoula Fly Guy.</p><p>He takes care of the trout. She takes care of what goes on the tacos.</p><p>Follow her on Instagram: <a href="https://www.instagram.com/moogalott" style="color:inherit;font-weight:600">@moogalott</a></p><a class="btn" href="https://www.missoulaflyguy.com/">Book a trip with Jake</a></div></div></section>
+
+<style>
+.ways{display:grid;grid-template-columns:repeat(4,1fr);gap:28px clamp(20px,3vw,44px);margin-top:44px}.ways h3{color:var(--red);margin-bottom:10px}
+@media(max-width:900px){.ways{grid-template-columns:1fr 1fr}}@media(max-width:480px){.ways{grid-template-columns:1fr}}
+</style>
+<section class="band"><div class="in"><h2 style="color:var(--tan)">Put it on everything</h2><div class="ways">
+<div><h3>Trout tacos</h3><p>Green Drake, shredded cabbage and a squeeze of lime.</p></div><div><h3>Eggs</h3><p>Dry Fly over a fried egg and a warm tortilla.</p></div><div><h3>Boat lunch</h3><p>Any jar, a bag of chips and a cooler. Nothing else needed.</p></div><div><h3>Burgers</h3><p>Hot Hatch with pepper jack, in place of the ketchup.</p></div></div></div></section>
+
+<style>
+.ord{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(36px,6vw,84px);margin-top:36px;align-items:start}
+.row{display:grid;grid-template-columns:76px 1fr auto;gap:16px;align-items:center;padding-block:14px;border-bottom:3px solid var(--ink)}
+.row img{width:76px;height:76px;object-fit:cover;border-radius:18px;border:4px solid var(--ink)}.row b{font:22px/1.15 Ribeye,Georgia,serif;display:block}
+.q{display:flex;align-items:center;background:var(--ink);color:var(--cream);border-radius:30px}.q button{width:46px;height:46px;border:0;background:none;color:inherit;font:22px/1 "Archivo Black",Arial,sans-serif;cursor:pointer;border-radius:50%}.q output{min-width:24px;text-align:center;font-weight:600}
+.fr{width:100%;aspect-ratio:2.5;object-fit:cover;border-radius:30px;border:8px solid var(--ink);margin-top:34px}.slip{background:var(--ink);color:var(--cream);border-radius:40px;padding:clamp(24px,3vw,38px);display:grid;gap:16px;outline:10px solid var(--red)}
+.slip label{display:grid;gap:6px;font-weight:600}.slip input,.slip select{font:16px Archivo,Arial,sans-serif;min-height:48px;padding:8px 14px;border-radius:14px;border:2px solid var(--tan);background:#222920;color:var(--cream);width:100%}
+.tot{display:flex;justify-content:space-between;align-items:baseline;font:20px "Archivo Black",Arial,sans-serif}.tot span:last-child{font-size:38px;line-height:1}
+.slip .btn{width:100%}.slip .btn.o{background:none;box-shadow:inset 0 0 0 3px var(--tan);color:var(--cream)}#say{min-height:1.6em;font-weight:600}
+@media(max-width:860px){.ord{grid-template-columns:1fr}}@media(max-width:420px){.row{grid-template-columns:56px 1fr auto;gap:10px}.row img{width:56px;height:56px}.q button{width:44px}.row b{font-size:19px}}
+</style>
+<section class="tan band" id="order"><div class="in"><h2>Order your jars</h2><div class="ord"><div><div id="rows"></div><img class="fr" src="img/fresh.jpg" alt="Tomatoes, jalapeños, habaneros, tomatillos, onion, garlic, cilantro, limes and salt on dark wood"></div>
+<form class="slip" id="form"><div class="tot"><span id="count"></span><span id="total"></span></div>
+<label for="nm">Your name<input id="nm" autocomplete="name" required></label>
+<label for="how">How you’ll get it<select id="how"><option>Pick up in Missoula</option><option>Local delivery</option></select></label>
+<button class="btn r" type="submit">Copy my order</button><a class="btn o" id="sms" href="#order">Text it to Megan</a>
+<p id="say" role="status"></p><p class="note">Copy the order and text it to <b id="ph"></b> (sample number). Megan will text back with a pickup time. Pay her when you collect.</p></form></div></div></section>
+</main>
+
+<style>footer{padding-block:64px 48px}footer .ff{width:150px;margin-top:14px;border-radius:50%}footer .two{align-items:start}footer h2{color:var(--red)}footer a{color:var(--hot)}footer .law{border-top:3px solid var(--teal);margin-top:44px;padding-top:22px;font-size:15px}footer .law p{max-width:85ch}</style>
+<footer><div class="in"><div class="two"><div class="txt"><h2>Lick the lid.<br>Return the jar.</h2></div><div class="txt" style="gap:8px"><b>Fly Gal Salsa</b><span>Missoula, Montana</span><span>Call or text <span id="ph2"></span> (sample number)</span><a href="https://www.instagram.com/moogalott">Instagram @moogalott</a><a href="https://www.missoulaflyguy.com/">Missoula Fly Guy: guided fly fishing with Jake</a><a class="ff" href="https://www.missoulaflyguy.com/" aria-label="Missoula Fly Guy website"><img src="img/flyguy.png" width="650" height="650" alt="Missoula Fly Guy logo"></a></div></div>
+<div class="law"><p>Made in a home kitchen that is not licensed or inspected. Sold directly to you, in Montana only, for your own household. Keep refrigerated. Have a food allergy? Ask Megan what’s in the batch before you order.</p></div></div></footer>
+
+<script>{
+// ---- Megan: change phone, names, prices and ingredients here ----
+const PHONE='(406) 555-0100';
+const S=[
+ {id:'mild',n:'Dry Fly',k:'Mild red',h:1,p:10,d:'Chunky tomato, white onion, garlic, cilantro and lime. Easy on the heat, big on tomato.'},
+ {id:'verde',n:'Green Drake',k:'Medium verde',h:2,p:10,d:'Roasted tomatillo, jalapeño, onion, cilantro and lime. Tart, bright and a little smoky.'},
+ {id:'hot',n:'Hot Hatch',k:'Hot, fire-roasted',h:3,p:12,d:'Charred tomato, red chile, habanero and garlic. Starts sweet, then catches up with you.'}];
+// ------------------------------------------------------------------
+const $=i=>document.getElementById(i),q={mild:1,verde:1,hot:0};
+$('ph').textContent=$('ph2').textContent=PHONE;
+$('jars').innerHTML=S.map(s=>`<article><div class="frame"><img src="img/${s.id}.jpg" alt="A 16 oz glass jar of ${s.k.toLowerCase()} salsa"></div><h3>${s.n}</h3><div class="heat">${[1,2,3].map(i=>`<i class="${i<=s.h?'on':''}"></i>`).join('')}<span>${s.k}</span></div><p>${s.d}</p><div class="pr">$${s.p} <small>16 oz jar</small></div><button class="btn" data-add="${s.id}">Add a jar of ${s.n}</button></article>`).join('');
+$('rows').innerHTML=S.map(s=>`<div class="row"><img src="img/${s.id}.jpg" alt=""><div><b>${s.n}</b>${s.k}, $${s.p}</div><div class="q"><button type="button" data-d="-1" data-id="${s.id}" aria-label="One less ${s.n}">−</button><output id="q-${s.id}"></output><button type="button" data-d="1" data-id="${s.id}" aria-label="One more ${s.n}">+</button></div></div>`).join('');
+const n=()=>S.reduce((a,s)=>a+q[s.id],0),t=()=>S.reduce((a,s)=>a+q[s.id]*s.p,0);
+const msg=()=>`Hi Megan! Fly Gal Salsa order${$('nm').value.trim()?' for '+$('nm').value.trim():''}: ${S.filter(s=>q[s.id]).map(s=>q[s.id]+' x '+s.n).join(', ')}. Total $${t()}. ${$('how').value}.`;
+const draw=()=>{for(const s of S)$('q-'+s.id).textContent=q[s.id];$('count').textContent=n()+(n()===1?' jar':' jars');$('total').textContent='$'+t();$('sms').href='sms:+1'+PHONE.replace(/\D/g,'')+'?&body='+encodeURIComponent(msg())};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-id],[data-add]');if(!b)return;const a=b.dataset.add,i=a||b.dataset.id;q[i]=Math.max(0,Math.min(24,q[i]+(a?1:+b.dataset.d)));draw();$('say').textContent='';if(a){const o=b.textContent;b.textContent=`Added. ${q[i]} in your order`;clearTimeout(b.t);b.o??=o;b.t=setTimeout(()=>b.textContent=b.o,1600)}});
+$('form').addEventListener('input',draw);
+$('sms').addEventListener('click',e=>{if(!n()){e.preventDefault();$('say').textContent='Add at least one jar first.'}});
+$('form').addEventListener('submit',async e=>{e.preventDefault();if(!n()){$('say').textContent='Add at least one jar first.';return}
+ try{await navigator.clipboard.writeText(msg());$('say').textContent='Copied. Now paste it into a text to Megan.'}catch{$('say').textContent=msg()}});
+draw();
+}</script></body></html>
